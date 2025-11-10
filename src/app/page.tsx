@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarStyleMinimal from '@/components/navbar/NavbarStyleMinimal';
@@ -29,7 +29,6 @@ export default function Home() {
       <div id="nav" data-section="nav">
         <NavbarStyleMinimal
           logoSrc="https://pixabay.com/get/gf477b69f2ba424ee9afc0d61bc1005803c8e93d86f25a3d60f9d441b24a48003704b82734b496158d14bedd47d6ee1246a636eadd5c6211d2be97118d5be862e_1280.jpg"
-          logoAlt="Crystal Clean Windows"
           brandName="Crystal Clean Windows"
           button={{
             text: "Book Now",
@@ -216,8 +215,7 @@ export default function Home() {
               company: "San Clemente Resident",
               rating: 5,
               imageSrc: "https://pixabay.com/get/g47c8899a512e32cabd37fdb68b15fd08ffa72e47fcc6a58f564d15dc44e7c784dec9417f44ac9ae0de67e31b36b7196ba8b530d3b1d81e46b044838533cb9f5d_1280.jpg",
-              imageAlt: "Sarah Martinez testimonial",
-              text: "Crystal Clean Windows exceeded our expectations! They transformed our home's windows and the results are amazing. Professional, reliable, and eco-friendly service."
+              imageAlt: "Sarah Martinez testimonial"
             },
             {
               id: "2",
@@ -226,8 +224,7 @@ export default function Home() {
               company: "Downtown Boutique",
               rating: 5,
               imageSrc: "https://pixabay.com/get/gc60da790b03608626b5e6f5d44d24c3a74778e71d3e703ea4f286eac87dd81e07557f9b403ecb636d33c7b3701e1d11ecf2e2c9f329062dcf0833a724662130e_1280.jpg",
-              imageAlt: "Mike Johnson testimonial",
-              text: "As a business owner, first impressions matter. Crystal Clean Windows keeps our storefront sparkling and our customers notice the difference. Highly recommend!"
+              imageAlt: "Mike Johnson testimonial"
             },
             {
               id: "3",
@@ -236,8 +233,7 @@ export default function Home() {
               company: "Coastal Properties",
               rating: 5,
               imageSrc: "https://pixabay.com/get/g159ef94e402891ec49031adc6cbf23ce3dfea0f501768239bcdd2cf5499fc41067b758ce09205778f7e1618bc624bb9f70354ad266471ba61c7145057622b959_1280.jpg",
-              imageAlt: "Lisa Chen testimonial",
-              text: "Managing multiple properties means I need reliable service providers. Crystal Clean Windows delivers consistent quality and their maintenance plans save us time and money."
+              imageAlt: "Lisa Chen testimonial"
             },
             {
               id: "4",
@@ -246,8 +242,7 @@ export default function Home() {
               company: "San Clemente Hills",
               rating: 5,
               imageSrc: "https://pixabay.com/get/g5984227f90430c9621f3375a9d265e6e0350b49daecf1dec86fee011b7b51e431c719df9b8dd54bcea342b11b551e884438f1e694252ebfd911961d4f9411fc7_1280.jpg",
-              imageAlt: "Robert Davis testimonial",
-              text: "The team at Crystal Clean Windows is fantastic! Same-day service, eco-friendly products, and our windows have never looked better. Worth every penny!"
+              imageAlt: "Robert Davis testimonial"
             }
           ]}
         />
